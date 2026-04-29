@@ -1,0 +1,29 @@
+<div class="container">
+    <div class="card shadow mb-4">
+        <div class="card-body">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th colspan="4">Liste des Parfums</th>
+                    </tr>
+                    <tr>
+                        <th>Id</th>
+                        <th>Nom</th>
+                        <th>Prix</th>
+                        <th>Date Création</th>
+                    </tr>
+                </thead>
+                @for (parfum of parfums; track parfum) {
+                <tbody>
+                    <tr>
+                        <td>{{parfum.idParfum}}</td>
+                        <td>{{parfum.nomParfum}}</td>
+                        <td>{{parfum.prixParfum}}</td>
+                        <td>{{parfum.dateCreation | date:'dd/MM/yyyy'}}</td>
+                    </tr>
+                </tbody>
+                }
+            </table>
+        </div>
+    </div>
+</div>
